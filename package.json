@@ -1,0 +1,18 @@
+{
+  "name": "sonarcloud-npm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal npm project for demoing a SonarQube Cloud scan",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": ["src/**/*.js"],
+    "coverageReporters": ["lcov", "text-summary"]
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
