@@ -1,4 +1,4 @@
-# sonarcloud-npm
+# sonarsource-npm
 
 Minimal npm/Jest project for demoing a SonarQube Cloud scan with the `sonar-scanner` CLI (via the official GitHub Action). Jest writes `coverage/lcov.info`, which the scanner imports.
 
