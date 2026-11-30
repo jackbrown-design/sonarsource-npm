@@ -16,3 +16,5 @@ Settings → Secrets and variables → Actions:
 - Variable `SONAR_PROJECT_KEY` (optional, defaults to `<owner>_<repo>`)
 
 Turn off Automatic Analysis for the project in SonarQube Cloud, or it will conflict with the CI scan.
+
+<!-- temporary file to test merge blocking -->
